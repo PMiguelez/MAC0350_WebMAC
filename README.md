@@ -6,3 +6,5 @@
 ### Uma tela para busca de problemas pelo nome da pessoa que os resolveu (com hx-get)
 ### Opção de deletar problemas adicionados (com hx-delete)
 ### Opção de atualizar nome da pessoa (com hx-put)
+##
+### Autor: Pedro Miguelez
