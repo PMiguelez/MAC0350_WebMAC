@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <title> Log de treinos </title>
+        <link rel="stylesheet" href="../static/styles.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <script src="../static/home_script.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/htmx.org@2.0.8/dist/htmx.js" integrity="sha384-ezjq8118wdwdRMj+nX4bevEi+cDLTbhLAeFF688VK8tPDGeLUe0WoY2MZtSla72F" crossorigin="anonymous"></script>
+    </head>
+    <body class="body">
+        <header class="header">
+            <a href="/" class="header_link"> Buscar </a>
+            <br>
+            <a href="/criar" class="header_link"> Criar </a>
+        </header>
+
+        <div class="search_tables">
+            <div class="search_table">
+                <p class="title"> Pessoas </p>
+                <input hx-get="/pessoas"
+                    hx-target="#people_list"
+                    hx-trigger="input changed delay::200ms"
+                    name = "search"
+                    placeholder="Nome">
+                </input>
+
+                <div id = "people_list"
+                    hx-get="/pessoas"
+                    hx-target="#people_list"
+                    hx-trigger="load, refresh">
+                </div>
+            </div>
+
+            <div class="search_table">
+                <p class="title"> Problemas </p>
+                <input hx-get="/problemas"
+                    hx-target="#problem_list"
+                    hx-trigger="input changed delay::200ms"
+                    name = "search"
+                    placeholder="Titulo">
+                </input>
+
+                <div id = "problem_list"
+                    hx-get="/problemas"
+                    hx-target="#problem_list"
+                    hx-trigger="load, refresh">
+                </div>
+            </div>
+        </div>
+
+    </body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <title> Log de treinos </title>
+        <link rel="stylesheet" href="../static/styles.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <script src="static/home_script.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/htmx.org@2.0.8/dist/htmx.js" integrity="sha384-ezjq8118wdwdRMj+nX4bevEi+cDLTbhLAeFF688VK8tPDGeLUe0WoY2MZtSla72F" crossorigin="anonymous"></script>
+    </head>
+    <body class = "body">
+        <header class="header">
+            <a href="/" class="header_link"> Buscar </a>
+            <br>
+            <a href="/criar" class="header_link"> Criar </a>
+        </header>
+
+        <div class="add_forms">
+            <form hx-post="/pessoas"
+                hx-swap="none"
+                hx-on::after-request="window.location.href='/'">
+                <input type="text" name="name" placeholder="Nome" required>
+                <button class="add_button" type="submit">Adicionar pessoa</button>
+            </form>
+            <form hx-post="/problemas"
+                hx-swap="none"
+                hx-on::after-request="window.location.href='/'">
+                <input type="text" name="title" placeholder="Titulo" required>
+                <button class="add_button" type="submit">Adicionar problema </button>
+            </form>
+        </div>
+    </body>
+</html>

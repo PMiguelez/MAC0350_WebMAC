@@ -1,0 +1,23 @@
+<div>
+    {% for problem in problems %}
+        <div id = "problem_{{ problem.id }}">
+            <p class="name"> {{ problem.title }} </p>
+            <button hx-delete = "/problemas?problem_id={{ problem.id }}"
+                    hx-target = "#problem_{{ problem.id }}"
+                    class = "remove_button">
+                 &#10006
+            </button>
+            
+            <button onclick="document.getElementById('edit_problem_{{ problem.id }}').style.display = 'block'" class = "edit_button"> editar </button>
+            
+            <form class="edit_form" id="edit_problem_{{ problem.id }}" style="display:none"
+                hx-put="/problemas?problem_id={{ problem.id }}"
+                hx-swap="none"
+                hx-on::after-request="htmx.trigger('#problem_list', 'refresh')">
+                <input type="text" name="title" placeholder="Novo titulo" required>
+                <button class="save_button" type="submit"> Salvar titulo </button>
+                <button class="cancel_button" onclick="document.getElementById('edit_problem_{{ problem.id }}').style.display = 'none'"> cancelar </button>
+            </form>
+        </div>
+    {% endfor %}
+</div>

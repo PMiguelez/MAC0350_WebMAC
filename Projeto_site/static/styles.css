@@ -1,0 +1,189 @@
+p, a, button{
+    font-size: 1vw;
+}
+
+.body{
+    background-color: lightcyan;
+    margin: 0;
+}
+
+.header{
+    display:flex; 
+    margin-bottom: 1vw;
+    align-items: center; 
+    justify-content: flex-start; 
+    overflow: hidden;
+    background-color: rgb(35, 35, 35)
+}
+
+.search_tables{
+    display:flex; 
+    justify-content: space-around;
+    margin-top: 3vw;
+}
+
+.search_table{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.person_solves{
+    margin-left: 1vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    height: 50vw;
+}
+
+.add_forms{
+    margin-left: 1vw;
+}
+
+.add_button{
+    border-radius:0.5vw;
+    border:none;
+    padding: 0.25vw 0.4vw;
+    font-size: 0.8vw;
+    font-family: Verdana, Arial, Helvetica;
+    color:white;
+    background-color: rgb(30, 30, 30);
+}
+
+.add_button:hover{
+    background-color: rgb(255, 255, 255);
+    color:black;
+    cursor: pointer;
+}
+
+.header_link{
+    text-decoration:none;
+    padding: 0.6vw 1vw;
+    font-size: 1.2vw;
+    font-family: Verdana, Arial, Helvetica;
+    color: rgb(230, 230, 230);
+}
+
+.header_link:hover{
+    background-color: lightcyan;
+    color: black;
+}
+
+.title{
+    color:rgb(20,20,20);
+    font-family: Verdana, Arial, Helvetica;
+    font-size: 1.2vw;
+    font-weight: bold;
+}
+
+.secondary_title{
+    color:rgb(30,30,30);
+    font-family: Verdana, Arial, Helvetica;
+    font-size: 1vw;
+}
+
+.solve_button{
+    border:none;
+    padding: 0.25vw 0.7vw;
+    color: white;
+    background-color: rgb(0, 100, 0);
+    align-self: center;
+}
+
+.solve_edit_form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.remove_button{
+    width: 1.3vw;
+    height: 1.3vw;
+    border-radius: 50%;
+    font-size:0.6vw;
+    border:none;
+    background-color: red;
+    color:white;
+    text-align:center;
+}
+
+.remove_button:hover{
+    background-color: darkred;
+    cursor:pointer;
+}
+
+.edit_button{
+    border-radius:2vw;
+    border:none;
+    padding: 0.25vw 0.7vw;
+    color:white;
+    background-color: rgb(20, 60, 20);
+}
+
+.edit_button:hover{
+    background-color: black;
+    cursor:pointer;
+}
+
+.solves_button{
+    text-decoration:none;
+    border-radius:0.5vw;
+    border:none;
+    padding: 0.25vw 0.6vw;
+    font-size: 0.8vw;
+    font-family: Verdana, Arial, Helvetica;
+    color:white;
+    background-color: rgb(30, 30, 80);
+}
+.solves_button:hover{
+    background-color: black;
+    cursor:pointer;
+}
+
+.name{
+    border-radius: 0.4vw;
+    margin-bottom: 0.2vw;
+    margin-top: 1.5vw;
+    background-color: rgb(240, 220, 240);
+    color:black;
+    padding: 0.25vw 0.6vw;
+    font-family: Verdana, Arial, Helvetica;
+}
+
+.edit_form{
+    margin-top: 0.5vw;
+}
+
+.save_button{
+    border-radius:2vw;
+    border:none;
+    padding: 0.25vw 0.7vw;
+    color:rgb(255, 255, 255);
+    background-color: rgb(40, 40, 40);
+}
+
+.save_button:hover{
+    background-color: rgb(100, 100, 100);
+    cursor:pointer;
+}
+
+.cancel_button{
+    border-radius:2vw;
+    border:none;
+    padding: 0.25vw 0.7vw;
+    color:white;
+    background-color: rgb(100, 20, 20);
+}
+.cancel_button:hover{
+    background-color: rgb(150, 20, 20);
+    cursor:pointer;
+}
+
+input {
+    border: none;
+    border-bottom: 0.1vw solid rgb(100, 100, 100);
+    background-color: transparent;
+    height: 1.2vw;
+    text-align: left;
+    margin-top: 0.3vw;
+}

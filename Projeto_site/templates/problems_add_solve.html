@@ -1,0 +1,13 @@
+<div>
+    {% for problem in problems %}
+        <div class="solve_edit_form" id = "problem_{{ problem.id }}">
+            <p class="name"> {{ problem.title }} </p>
+            <button class="solve_button" hx-post="/solves?problem_id={{ problem.id }}&person_id={{ person.id }}"
+                    hx-target="#solved"
+                    hx-swap="beforeend"
+                    hx-on::after-request="htmx.trigger('#problem_list', 'refresh')"> 
+                Marcar como resolvido 
+            </button>
+        </div>
+    {% endfor %}
+</div>
